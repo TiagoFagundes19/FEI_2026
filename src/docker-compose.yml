@@ -7,6 +7,6 @@ services:
     image: cc7261:rest
     container_name: servidor
     volumes:
-      - ./app:/code/app
+      - ./app:/app
     ports:
       - 80:80
